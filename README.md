@@ -16,3 +16,6 @@
 - 순수 HTML/CSS/JavaScript로 작성된 단일 페이지 앱 (외부 라이브러리 없음)
 - 효과음은 Web Audio API로 즉석 생성
 - 오프라인 지원을 위한 서비스 워커(`sw.js`) 포함
+
+## 제작
+Made by 저동고 황부장
